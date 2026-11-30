@@ -1,0 +1,41 @@
+[
+  {
+    "id": "body-1",
+    "nombre": "Body Básico",
+    "categoria": "Bodies",
+    "precio": 45000,
+    "marca": "NIREN BOUTIQUE",
+    "tipoPrecio": "PRECIO AL DETAL",
+    "disponible": true,
+    "fotos": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800"
+    ]
+  },
+  {
+    "id": "blusa-1",
+    "nombre": "Blusa Suave",
+    "categoria": "Blusas",
+    "precio": 58000,
+    "marca": "NIREN BOUTIQUE",
+    "tipoPrecio": "PRECIO AL DETAL",
+    "disponible": true,
+    "fotos": [
+      "https://images.unsplash.com/photo-1564257631407-4deb25f9c8e7?w=800",
+      "https://images.unsplash.com/photo-1551163943-3f6a855d1156?w=800"
+    ]
+  },
+  {
+    "id": "camisa-1",
+    "nombre": "Camisa Clásica",
+    "categoria": "Camisas",
+    "precio": 72000,
+    "marca": "NIREN BOUTIQUE",
+    "tipoPrecio": "PRECIO AL DETAL",
+    "disponible": false,
+    "fotos": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800"
+    ]
+  }
+]
